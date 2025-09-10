@@ -1,0 +1,26 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/myapp   # replace with your actual binary name
+
+# Test binaries
+*.test
+
+# Output of `go build`
+*.out
+
+# Dependency directories (if you ever vendor)
+vendor/
+
+# IDE/editor configs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+.env
